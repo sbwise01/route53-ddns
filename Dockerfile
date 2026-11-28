@@ -1,3 +1,4 @@
+# No functional change; retrigger PR CI on the cluster ARC runner.
 FROM golang:1.24-alpine3.21 AS build
 ARG VERSION=dev
 COPY . /build/
