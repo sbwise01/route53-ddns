@@ -22,7 +22,7 @@ concurrency:
 jobs:
   escape-bot-trigger:
     name: Escape Bot Trigger
-    runs-on: ubuntu-latest
+    runs-on: arc-dind-route53-ddns
     outputs:
       bot_trigger: ${{ steps.escape-bot-trigger.outputs.bot_trigger }}
     # Same-repo PRs only. Fork PRs can't be granted write on the branch to push
@@ -44,7 +44,7 @@ jobs:
 
   verify-and-bump:
     name: Verify & bump
-    runs-on: ubuntu-latest
+    runs-on: arc-dind-route53-ddns
     needs: escape-bot-trigger
     # Same-repo PRs only. Fork PRs can't be granted write on the branch to push
     # the bump (and can't assume AWS roles), matching wise-k8s/terraform-plan.yml.
